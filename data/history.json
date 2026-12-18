@@ -85,11 +85,6 @@
   ],
   "jSZK6H7AgBI": [
     {
-      "timestamp": "2026-12-01T13:54:53.756568+00:00",
-      "views": 3848793,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-01T19:48:43.749955+00:00",
       "views": 3852364,
       "concurrent_viewers": 0
@@ -232,6 +227,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3931454,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3932359,
       "concurrent_viewers": 0
     }
   ],
@@ -861,11 +861,6 @@
   ],
   "LMbea5SozeM": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 19228672,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 19229506,
       "concurrent_viewers": 0
@@ -1009,14 +1004,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 19273713,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 19275331,
+      "concurrent_viewers": 0
     }
   ],
   "irNhWMG560k": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 19134187,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 19135018,
@@ -1161,14 +1156,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 19173937,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 19175053,
+      "concurrent_viewers": 0
     }
   ],
   "45r3OyaxvFE": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 17461447,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 17474172,
@@ -1313,14 +1308,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 17805085,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 17815901,
+      "concurrent_viewers": 0
     }
   ],
   "x50ONQrBPRM": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 11125116,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 11125836,
@@ -1465,14 +1460,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 11142213,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 11142409,
+      "concurrent_viewers": 0
     }
   ],
   "VZqAPdUvqnQ": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 12877346,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 12881048,
@@ -1617,14 +1612,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 12952071,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 12953504,
+      "concurrent_viewers": 0
     }
   ],
   "xMXp80Cntxw": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 9426136,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 9426578,
@@ -1769,14 +1764,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 9438800,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 9439140,
+      "concurrent_viewers": 0
     }
   ],
   "3QjXNSf6keg": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 7278175,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 7278418,
@@ -1921,14 +1916,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 7284771,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 7284985,
+      "concurrent_viewers": 0
     }
   ],
   "biUVW6Q0f2g": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 6563565,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 6564046,
@@ -2072,6 +2067,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 6575388,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 6575586,
       "concurrent_viewers": 0
     }
   ],
@@ -2229,11 +2229,6 @@
   ],
   "dmd5f5knGrw": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3331301,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3331496,
       "concurrent_viewers": 0
@@ -2377,14 +2372,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3334979,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3335043,
+      "concurrent_viewers": 0
     }
   ],
   "KsNI7DeozPA": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3527539,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3528046,
@@ -2529,14 +2524,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3542107,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3542493,
+      "concurrent_viewers": 0
     }
   ],
   "BGUTv2K_SWs": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3794844,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3796183,
@@ -2681,14 +2676,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3816617,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3817114,
+      "concurrent_viewers": 0
     }
   ],
   "piDI2wXlgFs": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3861600,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3863538,
@@ -2833,14 +2828,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3898317,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3899348,
+      "concurrent_viewers": 0
     }
   ],
   "k3esjgmbphQ": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3656539,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3656946,
@@ -2985,14 +2980,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3664497,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3664741,
+      "concurrent_viewers": 0
     }
   ],
   "VSQjwXv3QQk": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3319293,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3319326,
@@ -3137,14 +3132,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3320594,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3320629,
+      "concurrent_viewers": 0
     }
   ],
   "hQAHI7aD1Dk": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 2959810,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 2959818,
@@ -3289,14 +3284,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2960367,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2960381,
+      "concurrent_viewers": 0
     }
   ],
   "HzzzoomJ-Os": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 2918157,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 2918311,
@@ -3441,6 +3436,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2923020,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2923152,
+      "concurrent_viewers": 0
     }
   ],
   "LHoHInbPkk0": [
@@ -3556,11 +3556,6 @@
     }
   ],
   "-3louRPb1rw": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3647762,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3651535,
@@ -3705,14 +3700,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3739148,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3742432,
+      "concurrent_viewers": 0
     }
   ],
   "yX4DH_msPkI": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 2874251,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 2874896,
@@ -3857,14 +3852,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2892877,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2893256,
+      "concurrent_viewers": 0
     }
   ],
   "dSDUAAr-w_g": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3472103,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3474767,
@@ -4009,14 +4004,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3548994,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3550612,
+      "concurrent_viewers": 0
     }
   ],
   "dy-oCN2NxfA": [
-    {
-      "timestamp": "2026-11-25T13:04:29.171888+00:00",
-      "views": 2061885,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-11-25T18:42:57.940368+00:00",
       "views": 2062958,
@@ -4161,6 +4156,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2089732,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2089773,
+      "concurrent_viewers": 0
     }
   ],
   "ZvO7a4fxv_k": [
@@ -4276,11 +4276,6 @@
     }
   ],
   "NxsVluZzOJc": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3518984,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3522998,
@@ -4425,14 +4420,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3587894,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3589011,
+      "concurrent_viewers": 0
     }
   ],
   "ckiox3AugSo": [
-    {
-      "timestamp": "2026-12-06T00:50:01.315673+00:00",
-      "views": 2185178,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-06T06:56:47.628639+00:00",
       "views": 2185688,
@@ -4576,6 +4571,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2195607,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2195692,
       "concurrent_viewers": 0
     }
   ],
@@ -6170,11 +6170,6 @@
   ],
   "I9DDDe6oe_w": [
     {
-      "timestamp": "2026-12-10T19:08:44.213694+00:00",
-      "views": 92621,
-      "concurrent_viewers": 8
-    },
-    {
       "timestamp": "2026-12-11T01:12:16.259480+00:00",
       "views": 92967,
       "concurrent_viewers": 7
@@ -6318,6 +6313,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 100423,
       "concurrent_viewers": 5
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 100592,
+      "concurrent_viewers": 8
     }
   ],
   "wWe4W8oLpVs": [
@@ -6335,11 +6335,6 @@
     }
   ],
   "qSyo5d-dVzA": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 72555392,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 72560089,
@@ -6483,6 +6478,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 72694292,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 72698414,
       "concurrent_viewers": 0
     }
   ],
@@ -6640,11 +6640,6 @@
   ],
   "zdFy-O_wUTU": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 4452654,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 4453195,
       "concurrent_viewers": 0
@@ -6788,14 +6783,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 4464648,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4464868,
+      "concurrent_viewers": 0
     }
   ],
   "QjbepgVChIA": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 5532421,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 5533194,
@@ -6940,14 +6935,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 5569925,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 5570772,
+      "concurrent_viewers": 0
     }
   ],
   "czLjal_UA9Q": [
-    {
-      "timestamp": "2026-12-04T07:02:20.494511+00:00",
-      "views": 3533833,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-04T13:07:29.849840+00:00",
       "views": 3534350,
@@ -7091,6 +7086,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3562942,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3563003,
       "concurrent_viewers": 0
     }
   ],
@@ -7583,6 +7583,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2302439,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2303186,
       "concurrent_viewers": 0
     }
   ],
@@ -8747,11 +8752,6 @@
   ],
   "hwSg39yIBGU": [
     {
-      "timestamp": "2026-12-06T12:48:16.420126+00:00",
-      "views": 39072763,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-06T18:39:54.366101+00:00",
       "views": 39081944,
       "concurrent_viewers": 0
@@ -8895,14 +8895,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 39324739,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 39328338,
+      "concurrent_viewers": 0
     }
   ],
   "wQNZW8NhFjA": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 4190980,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 4191477,
@@ -9047,14 +9047,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 4203174,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4203514,
+      "concurrent_viewers": 0
     }
   ],
   "YylVwL4UIFU": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3775875,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3778318,
@@ -9198,6 +9198,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3823519,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3824584,
       "concurrent_viewers": 0
     }
   ],
@@ -9828,11 +9833,6 @@
   ],
   "h3qEwM6k074": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 4504040,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 4504300,
       "concurrent_viewers": 0
@@ -9976,14 +9976,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 4519957,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4520411,
+      "concurrent_viewers": 0
     }
   ],
   "lfqmnrTEu_4": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3957987,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3958211,
@@ -10127,6 +10127,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3965115,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3965241,
       "concurrent_viewers": 0
     }
   ],
@@ -10580,11 +10585,6 @@
   ],
   "0C_LS2lUWdg": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 6521011,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 6523293,
       "concurrent_viewers": 0
@@ -10728,14 +10728,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 6565293,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 6566340,
+      "concurrent_viewers": 0
     }
   ],
   "03qhcshfeMY": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 6642943,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 6648473,
@@ -10879,6 +10879,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 6773589,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 6779009,
       "concurrent_viewers": 0
     }
   ],
@@ -11310,11 +11315,6 @@
   ],
   "QSPPyA1736U": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 6484043,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 6487581,
       "concurrent_viewers": 0
@@ -11458,14 +11458,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 6569925,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 6573718,
+      "concurrent_viewers": 0
     }
   ],
   "B2Bon2X1jPQ": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 5505583,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 5509306,
@@ -11610,14 +11610,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 5597801,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 5601003,
+      "concurrent_viewers": 0
     }
   ],
   "UK_2X-lc6uw": [
-    {
-      "timestamp": "2026-12-10T19:08:44.213694+00:00",
-      "views": 2041850,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T01:12:16.259480+00:00",
       "views": 2042333,
@@ -11761,6 +11761,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2049339,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2049423,
       "concurrent_viewers": 0
     }
   ],
@@ -12811,11 +12816,6 @@
   ],
   "OIeLbmyraRQ": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 25611233,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 25616636,
       "concurrent_viewers": 0
@@ -12958,6 +12958,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 25759281,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 25763294,
       "concurrent_viewers": 0
     }
   ],
@@ -13790,11 +13795,6 @@
   ],
   "lF_QYSm2T-Q": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 5890181,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 5895228,
       "concurrent_viewers": 0
@@ -13937,6 +13937,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 6018540,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 6024200,
       "concurrent_viewers": 0
     }
   ],
@@ -14682,11 +14687,6 @@
   ],
   "z6sBvvg_004": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 5352753,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 5360377,
       "concurrent_viewers": 0
@@ -14830,14 +14830,14 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 5534996,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 5540921,
+      "concurrent_viewers": 0
     }
   ],
   "MWQtXTTAgeM": [
-    {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 2710544,
-      "concurrent_viewers": 0
-    },
     {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 2713687,
@@ -14981,6 +14981,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2786702,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2789091,
       "concurrent_viewers": 0
     }
   ],
@@ -15262,11 +15267,6 @@
   ],
   "u_Lb6sh9N0M": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3558004,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3561219,
       "concurrent_viewers": 0
@@ -15409,6 +15409,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 3638373,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3641016,
       "concurrent_viewers": 0
     }
   ],
@@ -16875,11 +16880,6 @@
   ],
   "WnVFoAGVftc": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 3824654,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 3833470,
       "concurrent_viewers": 0
@@ -17022,6 +17022,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 4037906,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4045394,
       "concurrent_viewers": 0
     }
   ],
@@ -18225,11 +18230,6 @@
   ],
   "9sI-gn18mNE": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 344807,
-      "concurrent_viewers": 20
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 346220,
       "concurrent_viewers": 27
@@ -18373,6 +18373,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 405647,
       "concurrent_viewers": 8
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 406718,
+      "concurrent_viewers": 14
     }
   ],
   "iaMgy_HGB6o": [
@@ -25527,11 +25532,6 @@
   ],
   "-whyPwKyRro": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 321838,
-      "concurrent_viewers": 53
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 325453,
       "concurrent_viewers": 101
@@ -25675,6 +25675,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 471831,
       "concurrent_viewers": 34
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 474777,
+      "concurrent_viewers": 67
     }
   ],
   "TJjAW5LqFSs": [
@@ -26836,11 +26841,6 @@
   ],
   "qE2hvqUhBkM": [
     {
-      "timestamp": "2026-12-09T13:20:45.403590+00:00",
-      "views": 2505558,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-10T01:19:11.316316+00:00",
       "views": 2516179,
       "concurrent_viewers": 0
@@ -26983,6 +26983,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2786798,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2794620,
       "concurrent_viewers": 0
     }
   ],
@@ -27624,11 +27629,6 @@
   ],
   "ca7owXr6FeA": [
     {
-      "timestamp": "2026-12-10T19:08:44.213694+00:00",
-      "views": 2394294,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T01:12:16.259480+00:00",
       "views": 2395067,
       "concurrent_viewers": 0
@@ -27771,6 +27771,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2435878,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2436936,
       "concurrent_viewers": 0
     }
   ],
@@ -29619,11 +29624,6 @@
   ],
   "R8qAK6u_o9Y": [
     {
-      "timestamp": "2026-12-11T01:12:16.259480+00:00",
-      "views": 2609982,
-      "concurrent_viewers": 0
-    },
-    {
       "timestamp": "2026-12-11T07:33:22.793053+00:00",
       "views": 2619051,
       "concurrent_viewers": 0
@@ -29766,6 +29766,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2833086,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2841856,
       "concurrent_viewers": 0
     }
   ],
@@ -36882,6 +36887,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2326508,
       "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2329751,
+      "concurrent_viewers": 0
     }
   ],
   "q7IcCzcWeok": [
@@ -38785,6 +38795,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 8601,
+      "concurrent_viewers": 8
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 8847,
       "concurrent_viewers": 8
     }
   ],
@@ -40932,6 +40947,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 397,
       "concurrent_viewers": 1
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 402,
+      "concurrent_viewers": 2
     }
   ],
   "tJKVhhT5cLM": [
@@ -41436,6 +41456,11 @@
     {
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 2826423,
+      "concurrent_viewers": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 2832454,
       "concurrent_viewers": 0
     }
   ],
@@ -45989,6 +46014,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 8029,
       "concurrent_viewers": 24
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 11499,
+      "concurrent_viewers": 24
     }
   ],
   "xIv5rVh0sXw": [
@@ -46129,6 +46159,11 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 10,
       "concurrent_viewers": 3
+    },
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 74,
+      "concurrent_viewers": 3
     }
   ],
   "oUdMmM0igSs": [
@@ -46220,6 +46255,307 @@
       "timestamp": "2026-12-18T06:41:52.388542+00:00",
       "views": 4,
       "concurrent_viewers": 0
+    }
+  ],
+  "DCRkSDtvWEQ": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4057,
+      "concurrent_viewers": 407
+    }
+  ],
+  "rKBklgjb8iQ": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 481,
+      "concurrent_viewers": 208
+    }
+  ],
+  "bGyRE2-0T9M": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 1558,
+      "concurrent_viewers": 117
+    }
+  ],
+  "2T2OOuHTQQE": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 32,
+      "concurrent_viewers": 36
+    }
+  ],
+  "rUwolxJOghI": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 769,
+      "concurrent_viewers": 23
+    }
+  ],
+  "jyXeNRB4gUY": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 451,
+      "concurrent_viewers": 19
+    }
+  ],
+  "xe6GOXABEhM": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 720,
+      "concurrent_viewers": 20
+    }
+  ],
+  "kVlw2b44VDs": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 29,
+      "concurrent_viewers": 15
+    }
+  ],
+  "aSub-j2yUf0": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 24,
+      "concurrent_viewers": 5
+    }
+  ],
+  "fy_3jOaB5IE": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 429,
+      "concurrent_viewers": 6
+    }
+  ],
+  "r7hohJCH1V4": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 766,
+      "concurrent_viewers": 8
+    }
+  ],
+  "pnfdeBsPAY4": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 8,
+      "concurrent_viewers": 5
+    }
+  ],
+  "RUDAew_OlJ4": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 8,
+      "concurrent_viewers": 6
+    }
+  ],
+  "viUeeXZSGcE": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 44,
+      "concurrent_viewers": 0
+    }
+  ],
+  "Le3s0ucwJJE": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 72,
+      "concurrent_viewers": 4
+    }
+  ],
+  "t_2s_djKQL0": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 19,
+      "concurrent_viewers": 4
+    }
+  ],
+  "SvYNdencZgE": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 26,
+      "concurrent_viewers": 4
+    }
+  ],
+  "tviL_2ik9xk": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 370,
+      "concurrent_viewers": 4
+    }
+  ],
+  "8Xrm4MBuiU0": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 8,
+      "concurrent_viewers": 2
+    }
+  ],
+  "v9FbajlAKBA": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 217,
+      "concurrent_viewers": 3
+    }
+  ],
+  "gXE0cIAlN4s": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 12,
+      "concurrent_viewers": 4
+    }
+  ],
+  "V0KncSur0is": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 265,
+      "concurrent_viewers": 2
+    }
+  ],
+  "gQ-EuuLTkpY": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 136,
+      "concurrent_viewers": 2
+    }
+  ],
+  "7p2mi0stH4E": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4,
+      "concurrent_viewers": 3
+    }
+  ],
+  "yvskBF3tgms": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4,
+      "concurrent_viewers": 1
+    }
+  ],
+  "rKM363B65OQ": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 12,
+      "concurrent_viewers": 1
+    }
+  ],
+  "DErNlWF95G0": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 7,
+      "concurrent_viewers": 4
+    }
+  ],
+  "fCIenrHPg9g": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 410,
+      "concurrent_viewers": 2
+    }
+  ],
+  "0d3GMc48Xbg": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 5,
+      "concurrent_viewers": 2
+    }
+  ],
+  "VHo9ZSoAD1g": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 12,
+      "concurrent_viewers": 3
+    }
+  ],
+  "Drt5ytyuAC8": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4,
+      "concurrent_viewers": 2
+    }
+  ],
+  "uZGrJPdjZ34": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 13,
+      "concurrent_viewers": 7
+    }
+  ],
+  "SDB34a4OXgE": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 9,
+      "concurrent_viewers": 2
+    }
+  ],
+  "Frbn4lONTUU": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 250,
+      "concurrent_viewers": 1
+    }
+  ],
+  "HF2rQx8-PAk": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 406,
+      "concurrent_viewers": 1
+    }
+  ],
+  "Fx5mdcCR5mE": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 116,
+      "concurrent_viewers": 0
+    }
+  ],
+  "hJAjvnQqD_s": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4,
+      "concurrent_viewers": 2
+    }
+  ],
+  "CRCGHcYIa8M": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 3,
+      "concurrent_viewers": 1
+    }
+  ],
+  "eiyzIXttvyg": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 7,
+      "concurrent_viewers": 1
+    }
+  ],
+  "sPaheEurl1E": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 4,
+      "concurrent_viewers": 1
+    }
+  ],
+  "U5-v6298j9g": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 761,
+      "concurrent_viewers": 1
+    }
+  ],
+  "WnnIo50qQXY": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 8,
+      "concurrent_viewers": 1
+    }
+  ],
+  "lsA18RjaYck": [
+    {
+      "timestamp": "2026-12-18T12:37:54.854816+00:00",
+      "views": 222,
+      "concurrent_viewers": 4
     }
   ]
 }
